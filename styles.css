@@ -1,0 +1,48 @@
+#main-text {
+    margin-top: 300px;
+    text-align: center;
+}
+.jawaban-dia {
+    display: grid;
+    place-items: center;
+
+}
+
+.jawaban-mau {
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 100px;
+    font-size: 15px;
+    border-radius: 100px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+    transition: height 1s, width 1s, font-size 1s;
+}
+
+.jawaban-gmw {
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 100px;
+    font-size: 15px;
+    border-radius: 100px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+}
+
+.jawaban-mau:hover{
+    opacity: 0.7;
+
+}
+
+.jawaban-gmw:hover {
+    opacity: 0.7;
+
+}
